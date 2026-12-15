@@ -2,7 +2,7 @@
 
 [https://mojojolite-sketch.github.io](https://mojojolite-sketch.github.io/) · [Cooking](https://mojojolite-sketch.github.io/workbench/index.html) · [Daily Briefs](https://mojojolite-sketch.github.io/daily/index.html) · [Sources Benchmark](https://mojojolite-sketch.github.io/sources/index.html) · [mojojolite-sketch/mojojolite-sketch.github.io](https://github.com/mojojolite-sketch/mojojolite-sketch.github.io)
 
-9 个赛道图谱 · 1447 个一手信源主体 · 563 篇单篇导读 · 7 份专题深挖
+9 个赛道图谱 · 1450 个一手信源主体 · 564 篇单篇导读 · 7 份专题深挖
 
 | 领域 | 核心问题与代表专题 | 实时索引 |
 | --- | --- | --- |
@@ -14,4 +14,4 @@
 | [宏观与金融](https://mojojolite-sketch.github.io/%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html) | 联储 TGA 流动性、日本加息下脆弱借户与抵押品分层、以及 AI Capex 信用风险如何传导？ | [3 核心判断](https://mojojolite-sketch.github.io/%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html) · [91 主体](https://mojojolite-sketch.github.io/%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#entities) · [40 导读](https://mojojolite-sketch.github.io/%E5%AE%8F%E8%A7%82%E4%B8%8E%E9%87%91%E8%9E%8D/index.html#blogs) |
 | [AI医药](https://mojojolite-sketch.github.io/AI%E5%8C%BB%E8%8D%AF/index.html) | AI 从头设计蛋白质/环肽/小分子与高敏液体活检早筛，如何跨过湿实验免纯化交付、基底膜解剖极限与医保盈利闭环？ | [3 核心判断](https://mojojolite-sketch.github.io/AI%E5%8C%BB%E8%8D%AF/index.html) · [67 主体](https://mojojolite-sketch.github.io/AI%E5%8C%BB%E8%8D%AF/index.html#entities) · [21 导读](https://mojojolite-sketch.github.io/AI%E5%8C%BB%E8%8D%AF/index.html#blogs) |
 | [Longevity](https://mojojolite-sketch.github.io/Longevity/index.html) | 如何从分子与生理第一性原理厘清“炎症与免疫力”的本质边界，并以可验证的运动习惯与抗炎饮食建立稳态？ — [高营养密度饮食](https://mojojolite-sketch.github.io/Longevity/nutrient-density-framework/refs/index.html) | [2 核心判断](https://mojojolite-sketch.github.io/Longevity/index.html) · [108 主体](https://mojojolite-sketch.github.io/Longevity/index.html#entities) · [22 导读](https://mojojolite-sketch.github.io/Longevity/index.html#blogs) |
-| [BookList](https://mojojolite-sketch.github.io/BookList/index.html) | 哪些书籍、长篇传记与行为心理学实证研究提供了跨周期可验证的决策模型与认知边界？ | [0 核心判断](https://mojojolite-sketch.github.io/BookList/index.html) · [8 主体](https://mojojolite-sketch.github.io/BookList/index.html#entities) · [3 导读](https://mojojolite-sketch.github.io/BookList/index.html#blogs) |
+| [BookList](https://mojojolite-sketch.github.io/BookList/index.html) | 哪些书籍、长篇传记与行为心理学实证研究提供了跨周期可验证的决策模型与认知边界？ | [0 核心判断](https://mojojolite-sketch.github.io/BookList/index.html) · [11 主体](https://mojojolite-sketch.github.io/BookList/index.html#entities) · [4 导读](https://mojojolite-sketch.github.io/BookList/index.html#blogs) |
