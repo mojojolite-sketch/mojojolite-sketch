@@ -2,7 +2,7 @@
 
 [https://mojojolite-sketch.github.io](https://mojojolite-sketch.github.io/) · [Cooking](https://mojojolite-sketch.github.io/workbench/index.html) · [Daily Briefs](https://mojojolite-sketch.github.io/daily/index.html) · [Sources Benchmark](https://mojojolite-sketch.github.io/sources/index.html) · [mojojolite-sketch/mojojolite-sketch.github.io](https://github.com/mojojolite-sketch/mojojolite-sketch.github.io)
 
-9 个赛道图谱 · 1446 个一手信源主体 · 563 篇单篇导读 · 7 份专题深挖
+9 个赛道图谱 · 1447 个一手信源主体 · 563 篇单篇导读 · 7 份专题深挖
 
 | 领域 | 核心问题与代表专题 | 实时索引 |
 | --- | --- | --- |
